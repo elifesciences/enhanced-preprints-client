@@ -47,7 +47,7 @@
     "@biomejs/biome": "^2.3.7",
     "@chromatic-com/storybook": "^5.0.0",
     "@next/eslint-plugin-next": "16.4.6",
-    "@playwright/test": "1.65.1",
+    "@playwright/test": "1.65.2",
     "@storybook-community/storybook-dark-mode": "^7.1.4",
     "@storybook/addon-a11y": "10.6.9",
     "@storybook/addon-docs": "10.6.9",
