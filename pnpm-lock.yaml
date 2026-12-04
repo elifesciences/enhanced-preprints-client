@@ -219,9 +219,6 @@ importers:
       react-i18next:
         specifier: ^16.0.0
         version: 16.5.3(i18next@25.6.3(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@5.9.3)
-      typescript-eslint:
-        specifier: ^8.49.0
-        version: 8.72.1(eslint@9.39.2(jiti@1.21.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@5.9.3)
       zod:
         specifier: ^4.0.0
         version: 4.6.7
@@ -3590,8 +3587,8 @@ packages:
     resolution: {integrity: sha512-I9y0rWsEonUUd18RZqidg8i6aMtPLX5a6TDzwHZ1senWdh8U/cv+EoSLZ6IASdZZSAKe6uM2ApgW7lk1vESrxQ==}
     hasBin: true
 
-  cross-spawn@7.0.6:
-    resolution: {integrity: sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==}
+  cross-spawn@7.1.2:
+    resolution: {integrity: sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==}
     engines: {node: '>= 8'}
 
   crypto-browserify@3.12.0:
@@ -9254,7 +9251,7 @@ snapshots:
   '@storybook/codemod@10.6.9(@babel/preset-env@7.29.7(@babel/core@7.29.7(supports-color@10.2.2))(supports-color@10.2.2))(@types/react@19.3.3)(react@19.3.1)(supports-color@10.2.2)':
     dependencies:
       '@types/cross-spawn': 6.0.6
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       es-toolkit: 1.53.1
       jscodeshift: 0.15.1(@babel/preset-env@7.29.7(@babel/core@7.29.7(supports-color@10.2.2))(supports-color@10.2.2))(supports-color@10.2.2)
       prettier: 3.9.10
@@ -10682,7 +10679,7 @@ snapshots:
       - utf-8-validate
       - vite-plus
 
-  cross-spawn@7.0.6:
+  cross-spawn@7.1.2:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0
@@ -11412,7 +11409,7 @@ snapshots:
       '@types/estree': 1.0.8
       ajv: 6.12.6
       chalk: 4.1.2
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       debug: 4.4.3(supports-color@10.2.2)
       escape-string-regexp: 4.0.0
       eslint-scope: 8.4.0
@@ -11472,7 +11469,7 @@ snapshots:
 
   execa@5.1.1:
     dependencies:
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       get-stream: 6.0.1
       human-signals: 2.1.0
       is-stream: 2.0.1
@@ -11659,12 +11656,12 @@ snapshots:
 
   foreground-child@2.0.0:
     dependencies:
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       signal-exit: 3.0.7
 
   foreground-child@3.1.1:
     dependencies:
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       signal-exit: 4.0.2
 
   fork-ts-checker-webpack-plugin@9.1.0(typescript@5.9.3)(webpack@5.106.2(@swc/core@1.6.5(@swc/helpers@0.5.23))(esbuild@0.28.2)):
@@ -12269,7 +12266,7 @@ snapshots:
   istanbul-lib-processinfo@2.0.3:
     dependencies:
       archy: 1.0.0
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       istanbul-lib-coverage: 3.2.0
       p-map: 3.0.0
       rimraf: 3.0.2
