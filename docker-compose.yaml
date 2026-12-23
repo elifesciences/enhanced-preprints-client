@@ -59,7 +59,7 @@ services:
 
   ## EPP server mock
   wiremock:
-    image: wiremock/wiremock:3.13.2-1@sha256:8bdd64a25db911ba521a38aebf1590d96767c2d29f3e941e2f496a760bbdf47d
+    image: wiremock/wiremock:3.13.3-1@sha256:69813a9bda7dc3b9761d009a93bc7ea1cd716d148eb0616572faba9b6cc079a3
     ports:
       - 3000:3000
     healthcheck:
