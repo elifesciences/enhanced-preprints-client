@@ -3,7 +3,7 @@ services:
 
   ## Image Server
   image-server:
-    image: ghcr.io/elifesciences/epp-image-server:master-62262f60-20261211.0643@sha256:01575076f961c7ad254bb43cd7493d65b950683e0d9c47ab3289a56ec827a825
+    image: ghcr.io/elifesciences/epp-image-server:master-d3dfb1c4-20261224.0917@sha256:ad735e23a69855f2e42d894ff908bb8e7204d7c4322396cfc5a4158d6a39fa0b
     depends_on:
       createbucket:
         condition: service_completed_successfully
